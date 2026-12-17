@@ -5,7 +5,7 @@
 
 import { generateScript } from "@/lib/gemini";
 import { makeVoiceover } from "@/lib/elevenlabs";
-import { getClips } from "@/lib/pexels";
+import { getClips } from "@/lib/pixabay";
 import { startRender } from "@/lib/creatomate";
 
 export const maxDuration = 60;
@@ -56,7 +56,7 @@ export async function GET(req: Request): Promise<Response> {
     console.log("[cron] Voiceover URL:", voiceUrl);
 
     // Step 3: Get clips
-    console.log("[cron] Step 3: Fetching clips from Pexels...");
+    console.log("[cron] Step 3: Fetching clips from Pixabay...");
     const clips = await getClips(script.keywords);
     console.log("[cron] Clips ready:", clips.length);
 

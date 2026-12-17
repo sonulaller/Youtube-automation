@@ -5,7 +5,7 @@ AI YouTube Shorts auto-poster project. Har din ek naya Shorts video banta hai au
 ## Yeh kya karta hai
 1. **Gemini** se script generate hota hai (Niche aur Language se)
 2. **ElevenLabs** se voiceover MP3 banta hai
-3. **Pexels** se vertical stock clips fetch hote hain
+3. **Pixabay** se vertical stock clips fetch hote hain
 4. **Creatomate** se video render hota hai (clips + voiceover + auto captions)
 5. Creatomate webhook se video **YouTube Shorts** par upload hota hai
 
@@ -16,7 +16,7 @@ AI YouTube Shorts auto-poster project. Har din ek naya Shorts video banta hai au
 | GEMINI_API_KEY | Google AI Studio | https://aistudio.google.com |
 | ELEVENLABS_API_KEY | ElevenLabs | https://elevenlabs.io |
 | ELEVENLABS_VOICE_ID | ElevenLabs (Voice Settings) | https://elevenlabs.io |
-| PEXELS_API_KEY | Pexels | https://www.pexels.com/api |
+| PIXABAY_API_KEY | Pixabay | https://www.pixabay.com/api/docs/ |
 | CREATOMATE_API_KEY | Creatomate | https://creatomate.com |
 | YT_CLIENT_ID / SECRET / REFRESH_TOKEN | Google Cloud Console | https://console.cloud.google.com |
 | BLOB_READ_WRITE_TOKEN | Vercel Blob | https://vercel.com/dashboard |
